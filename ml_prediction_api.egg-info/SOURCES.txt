@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+ml_prediction_api/__init__.py
+ml_prediction_api/config.py
+ml_prediction_api/main.py
+ml_prediction_api/model.py
+ml_prediction_api/schemas.py
+ml_prediction_api/train.py
+ml_prediction_api.egg-info/PKG-INFO
+ml_prediction_api.egg-info/SOURCES.txt
+ml_prediction_api.egg-info/dependency_links.txt
+ml_prediction_api.egg-info/requires.txt
+ml_prediction_api.egg-info/top_level.txt
+tests/test_api.py
